@@ -53,7 +53,7 @@ jobs:
           keyword: 睡前消息
           audio: true
           audio-file-template: 'output/{bvid}.m4a'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: output
           path: |
